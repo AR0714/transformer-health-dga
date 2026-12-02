@@ -8,3 +8,4 @@ shap==0.52.0
 scipy==1.18.0
 joblib==1.5.3
 openpyxl==3.1.5
+lightgbm==4.7.0
